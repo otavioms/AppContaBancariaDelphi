@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2025/08/12 21:03:51.000.851,=C:\Users\otavi\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2025/11/21 18:55:51.968,=C:\Users\otavi\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2025/11/21 19:06:15.489,C:\Users\otavi\Meu\Estudos\Curso Delphi\3 - POO\Avaliacao\TelaPrincipal.dfm=C:\Users\otavi\Documents\Embarcadero\Studio\Projects\Unit1.dfm</Transaction>
+    <Transaction>2025/11/21 19:06:15.489,C:\Users\otavi\Meu\Estudos\Curso Delphi\3 - POO\Avaliacao\TelaPrincipal.pas=C:\Users\otavi\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2025/11/21 19:06:20.146,C:\Users\otavi\Meu\Estudos\Curso Delphi\3 - POO\Avaliacao\ContaBancaria.dproj=C:\Users\otavi\Documents\Embarcadero\Studio\Projects\Project1.dproj</Transaction>
+    <Transaction>2025/11/21 19:13:50.798,=C:\Users\otavi\Meu\Estudos\Curso Delphi\3 - POO\Avaliacao\Unit1.pas</Transaction>
+    <Transaction>2025/11/21 19:15:50.288,C:\Users\otavi\Meu\Estudos\Curso Delphi\3 - POO\Avaliacao\TContaBancaria.pas=C:\Users\otavi\Meu\Estudos\Curso Delphi\3 - POO\Avaliacao\Unit1.pas</Transaction>
+    <Transaction>2025/11/21 19:16:27.515,C:\Users\otavi\Meu\Estudos\Curso Delphi\3 - POO\Avaliacao\AppContaBancaria.dproj=C:\Users\otavi\Meu\Estudos\Curso Delphi\3 - POO\Avaliacao\ContaBancaria.dproj</Transaction>
+    <Transaction>2025/11/21 19:16:33.564,C:\Users\otavi\Meu\Estudos\Curso Delphi\3 - POO\Avaliacao\ContaBancaria.pas=C:\Users\otavi\Meu\Estudos\Curso Delphi\3 - POO\Avaliacao\TContaBancaria.pas</Transaction>
+  </Transactions>
+</BorlandProject>

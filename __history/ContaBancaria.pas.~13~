@@ -1,0 +1,57 @@
+unit ContaBancaria;
+
+interface
+
+uses
+  System.SysUtils;
+
+type
+  TContaBancaria = class
+  private
+    FNumeroConta: string;
+    FNomeTitular: string;
+    FSaldo: double;
+  public
+    property NumeroConta: string read FNumeroConta write FNumeroConta;
+    property NomeTitular: string read FNomeTitular write FNomeTitular;
+
+    procedure Depositar(Valor: double);
+    function Sacar(Valor: double): Boolean;
+    function ExibirSaldo: Double;
+
+    constructor Create;
+  end;
+
+implementation
+
+{ TContaBancaria }
+
+constructor TContaBancaria.Create;
+begin
+  FSaldo := 0;
+end;
+
+procedure TContaBancaria.Depositar(Valor: double);
+begin
+  if Valor > 0 then
+    FSaldo := FSaldo + Valor;
+end;
+
+function TContaBancaria.ExibirSaldo: Double;
+begin
+  Result := FSaldo;
+end;
+
+function TContaBancaria.Sacar(Valor: double): Boolean;
+begin
+  if Valor <= 0 then
+    raise Exception.Create('Oasdfasdfasdfasdfa valor do saque deve ser maior que zero.');
+
+  if Valor > FSaldo then
+    raise Exception.Create('Saldo insuficiente para realizar o saque.');
+
+  FSaldo := FSaldo - Valor;
+  Result := True;
+end;
+
+end.
